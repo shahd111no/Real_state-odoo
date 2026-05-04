@@ -1,0 +1,33 @@
+<odoo>
+
+    <record id="properity_category" model="ir.module.category">
+        <field name="name">real state</field>
+    </record>
+
+
+    <record id="property_user_group" model="res.groups">
+        <field name="name">property user</field>
+        <field name="category_id" ref="app_one.properity_category"/>
+    </record>
+
+
+    <record id="property_manager_group" model="res.groups">
+        <field name ="name">property manager</field>
+        <field name="category_id" ref="app_one.properity_category"/>
+    </record>
+
+<!--rule to make each user see only record he has been created-->
+
+<!--    <record id="property_record_rule_byuser" model="ir.rule">-->
+<!--        <field name="name">property by user</field>-->
+<!--        <field name="model_id" ref="app_one.model_proprety"/>-->
+<!--        <field name="domain_force">[('create_uid','=','user.id')]</field>-->
+<!--        <field name="perm_read" eval="True"/>-->
+<!--        <field name="perm_write" eval="True"/>-->
+<!--        <field name="perm_create" eval="True"/>-->
+<!--        <field name="perm_unlink" eval="True"/>-->
+<!--    </record>-->
+
+
+
+</odoo>

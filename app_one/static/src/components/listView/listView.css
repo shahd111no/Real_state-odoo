@@ -1,0 +1,33 @@
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 16px;
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+.table-header {
+    background-color: #f5f7fa;
+}
+
+.table-header th {
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #e0e0e0;
+}
+.table-row td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.table-row:hover {
+    background-color: #f9fafb;
+    transition: 0.2s;
+}

@@ -1,0 +1,16 @@
+<odoo>
+    <data>
+        <record id="property77" model="proprety">
+            <field name="name">propertyData11</field>
+            <field name="id1">010236</field>
+        </record>
+        <record id="property55" model="proprety">
+            <field name="name">propertyData22</field>
+            <field name="id1">010333</field>
+        </record>
+         <record id="property66" model="proprety">
+            <field name="name">propertyData33</field>
+            <field name="id1">010333</field>
+        </record>
+    </data>
+</odoo>

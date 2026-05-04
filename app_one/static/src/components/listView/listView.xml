@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<templates xml:space="preserve">
+    <t t-name="app_one.ListView">
+<!--        <h1>helloword</h1>-->
+        <button class="btn btn-primary m-1 p-1" t-on-click="createRecord">click</button>
+
+        <button class="btn btn-primary m-1 p-1" t-on-click="toggleCreateForm">
+            <t t-if="state.showCreateForm">close</t>
+            <t t-else="">New</t>
+        </button>
+        <t t-if="state.showCreateForm">
+            <FormView/>
+        </t>
+        <div class="table-container">
+            <table class="custom-table">
+                <thead class="table-header">
+                    <tr>
+                        <th>name</th>
+                        <th>id1</th>
+                        <th>owner id</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+                <tbody>
+                    <t t-foreach="state.records" t-as="record" t-key="record.id">
+                        <tr>
+                            <td><t t-esc="record.name"/></td>
+                            <td><t t-esc="record.id1"/></td>
+                            <td><t t-esc="record.owner_id"/></td>
+                            <td><botton class="btn btn-danger" t-on-click ="deleteRecord.bind(this,record.id)">Delete</botton></td>
+                       </tr>
+
+                    </t>
+                </tbody>
+            </table>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<templates xml:space="preserve">
+    <t t-name="app_one.FormView">
+        <div class="p-3">
+            <div class="mb-3">
+                <label> name </label>
+                <input t-model="state.name" placeholder="EnterName"/>
+            </div>
+
+             <div class="mb-3">
+                <label> id1 </label>
+                <input t-model="state.id1" placeholder="EnterID"/>
+            </div>
+
+             <div class="mb-3">
+                <label> name </label>
+                <input t-model="state.owner_id" placeholder="Enter owner id"/>
+            </div>
+        </div>
+        <div class="footer">
+            <button class="btn btn-primary me-2" t-on-click="this.RecordCreate"> Save </button>
+            <button class="btn btn-danger me-2" t-on-click="this.cancel"> Cancel </button>
+        </div>
+
+    </t>
+</templates>
